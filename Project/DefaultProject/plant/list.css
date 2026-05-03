@@ -1,0 +1,63 @@
+:is(ul, ol):not(.not-list) {
+	padding: 1.5rem 1rem;
+	margin: 1rem auto;
+	border: 1px solid #333;
+	border-radius: 1rem;
+	width: 90%;
+
+	li {
+		padding: 0.3rem;
+		background-color: white;
+		border: 1px solid #243;
+		border-radius: 0.4rem;
+		margin: 0.3rem auto;
+		width: 90%;
+		transition:
+			scale 0.1s ease-out,
+			text-indent 0.1s ease-out,
+			color 0.2s ease,
+			background-color 0.2s ease;
+
+		&:hover {
+			text-indent: 2rem;
+			scale: 1.02;
+			color: white;
+			background-color: #245;
+		}
+	}
+}
+
+dl {
+	width: 90%;
+	margin: 1rem auto;
+	border: 1px solid #333;
+	border-radius: 1rem;
+	padding: 1rem;
+
+	dt {
+		font-weight: bold;
+		border: 2px solid #3333;
+		padding: 0.5rem 1rem;
+		border-radius: 1rem;
+	}
+
+	dd {
+		padding: 0.5rem 1rem;
+		border: 1px solid #3333;
+		border-radius: 0.3rem;
+		margin: 0.5rem auto;
+		width: 75%;
+		transition:
+			background-color 0.3s ease,
+			color 0.3s ease,
+			transform 0.3s ease,
+			border-color 0.3s ease;
+
+		&:hover {
+			transform: scale(1.03);
+			background-color: #3335;
+			color: white;
+			border-color: #3cf;
+		}
+	}
+}

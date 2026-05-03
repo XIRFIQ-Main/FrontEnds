@@ -1,0 +1,192 @@
+
+
+
+a {
+	color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+summary,
+figcaption,
+caption,
+blockquote,
+pre {
+	user-select: text;
+	margin: 1rem auto;
+	text-overflow: ellipsis;
+	min-width: 500px;
+	max-height: 300px;
+}
+
+q,
+span,
+u,
+i,
+b,
+s,
+ruby,
+bdo,
+bdi,
+a,
+strong,
+em,
+mark,
+small,
+sub,
+sup,
+code,
+var,
+samp,
+kbd,
+abbr,
+del,
+ins,
+time,
+data,
+cite {
+	text-overflow: ellipsis;
+	user-select: all;
+}
+
+dialog {
+	inset: 5%;
+	height: 90%;
+	width: 90%;
+	box-shadow: -5px 10px 12px 3px #3333;
+	padding: 1rem;
+	border: 1px solid #333;
+	border-radius: 1rem;
+}
+
+meter {
+	width: 75%;
+
+	&::-webkit-meter-bar {
+		background-color: #3333;
+		border-radius: 0.3rem;
+	}
+
+	&::-webkit-meter-optimum-value {
+		background-color: var(--primary-color);
+		border-radius: 0.3rem;
+	}
+
+	&::-webkit-meter-suboptimum-value {
+		background-color: color-mix(in srgb, var(--primary-color) 50%, transparent);
+		border-radius: 0.3rem;
+	}
+
+	&::-webkit-meter-even-less-good-value {
+		background-color: transparent;
+		border-radius: 0.3rem;
+	}
+}
+
+progress {
+	width: 75%;
+}
+
+img,
+picture {
+	max-width: 100%;
+	height: auto;
+	border-radius: 0.5rem;
+	box-shadow: 0 5px 3px #3333;
+}
+
+kbd {
+	background-color: #3333;
+	padding: 0.2rem 0.4rem;
+	border-radius: 0.3rem;
+	border: #243 2px solid;
+}
+
+:is(button, input, select, textarea):disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+	filter: grayscale(1);
+	pointer-events: none;
+}
+
+legend {
+	padding: 0.5rem 1rem;
+	border: 1px solid #3333;
+	border-radius: 1rem;
+	background-color: #3333;
+	color: white;
+}
+
+output {
+	background-color: #3333;
+	padding: 0.2rem 0.4rem;
+	border-radius: 0.3rem;
+	border: #243 2px solid;
+}
+
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] {
+	width: 75%;
+	accent-color: var(--primary-color);
+}
+
+select {
+	padding: 0.5rem 1rem;
+	border: 2px solid #3333;
+	border-radius: 0.3rem;
+	background-color: white;
+
+	&:focus {
+		outline: none;
+		scale: 1.03;
+		border-color: var(--primary-color);
+		box-shadow: 0 0 8px color-mix(in srgb, var(--primary-color), transparent 50%);
+	}
+}
+
+code,
+mark {
+	background-color: #3333;
+	padding: 0.2rem 0.4rem;
+	border-radius: 0.3rem;
+}
+
+mark {
+	background: #fc5a;
+}
+
+legend,
+label {
+	padding: 0.5rem 1rem;
+	border: 1px solid #36f;
+	border-radius: 1rem;
+	background-color: #46f4;
+	color: white;
+
+	&:hover {
+		background-color: #ddd5;
+		color: #333;
+	}
+}
+
+p {
+	text-align: justify;
+}
+
+:is(mark, a, label, .active-able) {
+	cursor: pointer;
+
+	&:hover {
+		transform: scale(1.03) translate(0, -3px);
+	}
+
+	&:active {
+		transform: none;
+	}
+}

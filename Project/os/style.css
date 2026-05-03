@@ -1,0 +1,165 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	transition:
+		padding-inline 0.3s ease,
+		text-shadow 0.3s ease,
+		filter 1s,
+		scale 0.6s,
+		box-shadow 0.4s,
+		border-color 0.3s ease,
+		background-color 0.3s ease,
+		scale 0.1s ease,
+		color 0.3s ease,
+		height 0.05s,
+		rotate 0.4s,
+        translate 0.2s,
+		transform 0.2s ease-in-out;
+}
+
+html
+{
+    text-align: center;
+	text-align-last: center;
+	font:
+		0.9rem/1.8 Arial,
+		Helvetica,
+		sans-serif;
+	user-select: none;
+	word-spacing: 4px;
+	letter-spacing: 1.05px;
+}
+
+
+body
+{
+    background-color: #112;
+    min-height: 100vh
+}
+
+main
+{
+    height: 100vh;
+    background-color: black;
+    
+    header {
+        background-color: #111a;
+        width: 95%;
+    }
+}
+
+#desktop {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+
+    .default {
+        position: absolute;
+        top: -200vh;
+        left: -200vw;
+        width: 500vw;
+        height: 500vh;
+        border-radius: 1rem;
+        background:
+            center center
+            radial-gradient(circle 10vw at 50% 50%, #fa0, #dd0, transparent),
+            repeating-radial-gradient(20vw at 50% 50%, #fa01, #dd02, #fa01),
+            left top/ 100vw 100vh
+            repeating-linear-gradient(to right, transparent, #fff8, transparent),
+            left top / 100% 100%
+            repeating-linear-gradient(to right bottom, #fffa, #3aa, #38f)
+        ;
+        box-shadow: 0 0 600px 400px #4cf8 inset;
+        animation: Rotate 60s infinite linear, Navigate 30s infinite alternate linear;
+
+        &.focus {
+            top: 5vh;
+            left: 5vw;
+            width: 90vw;
+            height: 100vh;
+        }
+    }
+}
+
+#taskbar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 1rem;
+    padding: 0.4rem;
+    height: 70px;
+    margin-inline: auto;
+    min-width: 25vw;
+    max-width: 90vw;
+    gap: 1rem;
+    width: fit-content;
+    background-color: #fff6;
+    box-shadow: 0 0 12px 3px #fff4;
+    border-radius: 1rem;
+    transition: 0.6s, min-width 0.2s;
+    
+    .App {
+        position: relative;
+        overflow: visible;
+        color: white;
+        aspect-ratio: 1/1;
+        height: 100%;
+        border-radius: 1rem;
+
+        .content {
+            border-radius: inherit;
+            position: absolute;
+            inset: 0;
+            background-color: #fff5;
+            padding: 0.4rem;
+            border: 2px solid transparent;
+            box-shadow: 0 0 1px 1px transparent;
+            &:hover {rotate: 360deg}
+
+            &:active {
+                rotate: 2turn;
+            }
+        }
+        
+        &:hover {
+            border-color: white;
+            scale: 1.4;
+            translate: 0 -45px;
+            box-shadow: 0 50px 15px 4px #fff4, 0 50px 15px 4px #fff4 inset;
+        }
+        
+        &:active 
+        {
+            scale: 0.8;
+                        box-shadow: 0 -100px 100px 10px #fff4, 0 50px 15px 4px #fff4 inset, 0 0 12px 3px #fffa;
+        }
+    }
+    
+    &:hover {
+        height: 80px;
+        padding: 0.6rem;
+        scale: 1.4;
+        box-shadow: 0 0 12px 3px #fffa;
+        bottom: 2rem;
+    }
+}
+
+@keyframes Rotate {
+    to
+    {
+        rotate: 360deg;
+    }
+}
+
+@keyframes Navigate {
+    from {
+        translate: -25vw -25vh;
+    }
+    to {
+        translate: 50vw 50vh;
+    }
+}

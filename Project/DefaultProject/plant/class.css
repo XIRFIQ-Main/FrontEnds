@@ -1,0 +1,10 @@
+.bubble {
+	box-shadow: 0 0 12px 3px #3337;
+	margin: 1rem auto;
+	border: 1px solid #333;
+	border-radius: 1rem;
+
+	&:hover {
+		box-shadow: 0 5px 30px 5px #335a;
+	}
+}

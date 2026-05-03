@@ -1,0 +1,125 @@
+@import url(Project/DefaultProject/plant/textInput.css);
+@import url(Project/DefaultProject/plant/button.css);
+@import url(Project/DefaultProject/plant/class.css);
+@import url(Project/DefaultProject/plant/transition.css);
+@import url(Project/DefaultProject/plant/anchor.css);
+@import url(Project/DefaultProject/plant/reset.css);
+/* @import url(Project/DefaultProject/plant/nav.css); */
+
+:root
+{
+	--primary-color: #e45;
+}
+
+*
+{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+img
+{
+	aspect-ratio: 1/1;
+	width: 40px;
+	object-fit: scale-down;
+}
+
+html
+{
+	font: 300 1.2rem/175% Arial, sans-serif;
+	color: #333;
+	background-color: #024;
+	user-select: none;
+}
+
+#header
+{
+	color: #ecf;
+	display: flex;
+	padding: 0;
+	flex-direction: column;
+	justify-content: space-evenly;
+	border-radius: 0 0 1rem 1rem;
+	margin-bottom: 2rem;
+
+	&:hover
+	{
+		width: calc(100% - 2rem);
+		padding: 1rem 2rem;
+		border-radius: 2rem;
+		margin: 1rem auto;
+
+		#header-top
+		{
+			border-radius: 1rem;
+		}
+
+		#path-where
+		{
+			margin: 1rem;
+			border-radius: 1rem;
+		}
+
+	}
+	
+	#header-top
+	{
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 0.4rem 2rem;
+
+		background:
+			var(--primary-color)
+			linear-gradient(
+				to top right,
+				transparent 5%,
+				#fff4 5% 10%,
+				transparent 10% 45%,
+				#fff4 45% 55%,
+				transparent 55% 90%,
+				#fff4 90% 95%,
+				transparent 95%
+			)
+		;
+
+		search
+		{
+			min-width: 500px;
+		}
+
+		search form
+		{
+			display: flex;
+			flex-direction: column;
+
+			input
+			{
+				width: 100%;
+			}
+
+			button
+			{
+				left: 0;
+				position: fixed;
+				bottom: -100rem;
+				width: 100%;
+			}
+
+			&:has(input:focus) button
+			{
+				bottom: -5rem;
+			}
+		}
+	}
+}
+
+#path-where
+{
+	display: flex;
+	justify-content: center;
+	gap: 2rem;
+	background: #2af2 linear-gradient(22deg ,#0005, #fff2, #26f1);
+	padding: 0.4rem;
+}

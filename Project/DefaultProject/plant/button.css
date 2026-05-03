@@ -1,0 +1,32 @@
+button,
+input[type="submit"],
+input[type="button"],
+input[type="reset"],
+.btn,
+::file-selector-button,
+[role="button"],
+[role="submit"],
+[role="reset"],
+[role="switch"] ::-webkit-file-upload-button {
+	background-color: var(--primary-color);
+	padding: 0.4rem 1rem;
+	border: none;
+	color: white;
+	border-radius: 0.3rem;
+	margin: 0.5rem 1rem;
+	cursor: pointer;
+	transition:
+		background-color 0.3s ease,
+		transform 0.1s ease;
+
+	&:hover {
+		box-shadow: 0 0 8px
+			color-mix(in srgb, var(--primary-color), transparent 50%);
+		transform: scale(1.05);
+		background-color: color-mix(in srgb, var(--primary-color), white 10%);
+	}
+
+	&:active {
+		transform: scale(0.95);
+	}
+}

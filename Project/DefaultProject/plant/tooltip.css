@@ -1,0 +1,29 @@
+:has(.tooltip){
+	position: relative;
+	
+	.tooltip {
+		position: absolute;
+		bottom: 0;
+		background-color: #0005;
+		color: white;
+		scale: 0;
+		translate: -50px -5px;
+		padding: 0.3rem 1rem;
+		border-radius: 1rem;
+		transform-origin: right top;
+		rotate: 180deg;
+		transform: skew(50deg);
+	}
+
+	&:hover .tooltip {
+		transform-origin: left bottom;
+		box-shadow: 0 0 8px 1px #fff6;
+		translate: 0 0;
+		scale: 1;
+		bottom: 1rem;
+		text-shadow: 0 0 12px 3px #fff4;
+		backdrop-filter: blur(5px);
+		rotate: 360deg;
+		transform: none;
+	}
+}

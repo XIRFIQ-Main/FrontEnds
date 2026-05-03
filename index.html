@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Blog</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="icon" href="favico.png">
+	<link rel="shortcut" href="favico.png">
+	<link rel="apple-touch-icon" href="favico.png">
+	<base href="./">
+	<meta name="author" content="Ahmed Masoud Al-Msulhy">
+	<meta name="keywords" content="template, project, html, css, blog, design">
+	<meta name="description" content="I have made this project as my try to make layout this is free to use.">
+</head>
+<body>
+	<header id="header">
+		<header id="header-top">
+			<div id="header-brand">
+				<a href="index.html"><img src="favico.png" alt="fav-ico"></a>
+			</div>
+
+			<search>
+				<form id="search-form" action="/search.html" method="GET" target="_blank">
+					<datalist id="search-hint">
+						<option value="Food">
+						<option value="Vegetable">
+						<option value="Fruit">
+						<option value="Apple">
+						<option value="Mango">
+					</datalist>
+
+					<div id="search-field">
+						<input type="search" name="query" aria-label="Search" placeholder="Search" required maxlength="20" list="search-hint">
+					</div>
+
+					<div id="search-actions">
+						<button type="submit">search</button>
+					</div>
+
+				</form>
+			</search>
+
+			<div id="user-manager">
+				<header>
+					<form id="user-profile-img-box" action="user-action" enctype="multipart/form-data" method="POST">
+						<label>
+							<input type="file" name="user-icon-upload" id="user-icon-upload" accept="image/*" hidden>
+							<img src="user.png" alt="User image">
+						</label>
+						
+						<button type="submit" hidden>save</button>
+					</form>
+				</header>
+
+				<!-- <div id="user-manager-content">
+					<ul>
+						<li><a href="/settings/user-manager">manage</a></li>
+						<li><a href="/settings/user-manager/view">view</a></li>
+						<li><a href="/settings/user-manager/bookmark">bookmark</a></li>
+						<li><a href="/settings/user-manager/history">history</a></li>
+					</ul>
+
+					<ul>
+						<li><a href="/settings/theme">theme</a></li>
+					</ul>
+				</div> -->
+			</div>
+		</header>
+
+		<ul id="path-where">
+			<li><a href="../../">home</a></li>
+			<li><a href="../">where</a></li>
+		</ul>
+	</header>
+
+	<main>
+
+	</main>
+
+	<nav>
+	</nav>
+
+	<footer>
+		<header id="footer-brand">
+			<h4 id="footer-header">
+				<a href="index.html"><img src="favico.png" alt="fav-ico"></a>
+			</h4>
+		</header>
+		<section>
+			<h4>Icons by</h4>
+			<hr>
+			<ul>
+				<li><a href="https://www.flaticon.com/free-icons/user" title="user icons">User icons created by kmg design - Flaticon</a></li>
+				<li><a href="https://www.flaticon.com/free-icons/happiness" title="happiness icons">Happiness icons created by Freepik - Flaticon</a></li>
+			</ul>
+		</section>
+	</footer>
+</body>
+</html>

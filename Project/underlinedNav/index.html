@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Links</title>
+
+		<style>
+			body {
+				display: grid;
+				place-content: center;
+				min-height: 100vh;
+				background: #333;
+			}
+
+			nav {
+				background: #3333;
+				padding: 1rem;
+				border-radius: 1rem;
+				box-shadow: 0 0 12px 3px #fff7;
+				border: white solid 0.4px;
+				width: 80vw;
+				display: flex;
+				justify-content: space-between;
+
+				a {
+					position: relative;
+					display: inline-block;
+					color: white;
+					margin: 0 20px;
+					text-decoration: none;
+					font-family: Arial;
+
+					&::after {
+						content: "";
+						display: block;
+						position: absolute;
+						background: white;
+						height: 1px;
+						border-radius: 4rem;
+						width: 100%;
+						bottom: -6px;
+						left: 0;
+						transform: scaleX(0);
+						transform-origin: right;
+						transition: transform 0.4s;
+					}
+
+					&:hover {
+						scale: 1.01;
+
+						&::after {
+							transform-origin: left;
+							transform: scaleX(1);
+						}
+					}
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<nav>
+			<a href="#">Link</a>
+			<a href="#">Link</a>
+			<a href="#">Link</a>
+			<a href="#">Link</a>
+		</nav>
+	</body>
+</html>

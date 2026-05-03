@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Transform</title>
+        <style>
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                user-select: none;
+                transition: 1s;
+            }
+            
+            body
+            {
+                display: grid;
+                min-height: 300vh;
+                place-content: center;
+            }
+            
+            section {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+                align-items: center;
+                padding: 1rem;
+                box-sizing: border-box;
+                width: min(50vh, 50vw);
+                aspect-ratio: 1/1;
+                background-color: #ccc;
+                border-radius: 1rem;
+                margin: 1rem auto;
+                box-shadow: 0 0 12px 0.1px;
+                border: 1px solid #666;
+                animation: 
+                    RotateZ 2s both infinite ease-in-out,
+                    Looking 5s alternate both infinite,
+                    AllTimeBoard 1s infinite both
+                ;
+                perspective: 300px;
+                transform-style: preserve-3d;
+                counter-reset: count;
+                
+                div {
+                    display: inline-grid;
+                    place-content: center;
+                    flex-basis: 50px;
+                    aspect-ratio: 1/1;
+                    border-radius: 0.4em;
+                    box-shadow: 0 0 12px 3px #3337;
+                    border: 1px solid white;
+                    background-image: linear-gradient(to right bottom, #a46, #26f);
+                    color: white;
+                    user-select: none;
+                    font: 400 1.2rem monospace;
+                    cursor: pointer;
+                    counter-increment: count;
+                    transform-style: preserve-3d;
+                    animation: UpDown 2s infinite alternate both linear;
+                    
+                    &:nth-child(1) {
+                    }
+
+                    &::before {
+                        content: counter(count);
+                        vertical-align: middle;
+                    }
+                }
+                
+                &:hover {
+                    perspective: 200px;
+                }
+            }
+            
+            @keyframes Looking {
+                from {
+                    perspective-origin: left top;
+                }
+                
+                to {
+                    perspective-origin: right bottom;
+                }
+            }
+            
+            @keyframes RotateZ {
+                to {
+                    transform: rotateZ(360deg);
+                }
+            }
+            
+            @keyframes AllTimeBoard {
+                from, to {
+                    transform: rotateX(60deg);
+                }
+            }
+            /*S ALt Down*/
+            
+            @keyframes UpDown {
+                from {
+                    transform: translateZ(60px);
+                }
+
+                to {
+                    transform: translateZ(20px);
+                }
+            }
+            
+            
+            .position-center {
+                transform: translate(-50%, -50%);
+                position: absolute;
+                top: 50%;
+                left: 50%;
+            }
+        </style>
+    </head>
+    <body>
+        <section>
+            <div></div>
+            <div></div>
+            <div></div>
+        </section>
+    </body>
+</html>
+
+<!--radial grad (closest-side) farthest-side-->

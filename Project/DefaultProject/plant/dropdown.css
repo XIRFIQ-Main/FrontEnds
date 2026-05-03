@@ -1,0 +1,18 @@
+.dropdown {
+	position: relative;
+	display: inline-block;
+
+	&:is(&.hover:hover, &:has(label input:checked)) .context {
+		box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		translate: 10px 15px;
+		visibility: visible;
+		opacity: 1;
+		scale: 1;
+	}
+}
+
+@media (max-pointer: coarse) {
+	.dropdown.hover:hover .context {
+		visibility: hidden;
+	}
+}

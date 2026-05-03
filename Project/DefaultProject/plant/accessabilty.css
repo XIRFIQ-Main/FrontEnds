@@ -1,0 +1,11 @@
+body > * {
+	outline: double transparent 2px;
+	outline-offset: 50vh;
+}
+
+/*-webkit-text-fill-coler, text-stoke*/
+
+body > :focus {
+	outline-color: var(--primary-color);
+	outline-offset: 25px;
+}

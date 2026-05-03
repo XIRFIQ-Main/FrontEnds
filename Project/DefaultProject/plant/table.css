@@ -1,0 +1,102 @@
+table {
+	width: 90%;
+	margin: 1rem auto;
+	border-collapse: collapse;
+	border-radius: 1rem;
+	box-shadow: 0 5px 3px #3333;
+}
+
+th,
+td {
+	padding: 0.8rem;
+
+	transition:
+		background-color 0.3s ease,
+		color 0.3s ease,
+		transform 0.3s ease,
+		border-color 0.3s ease;
+	border: 2px solid transparent;
+}
+
+:is(th, td):hover {
+	background-color: #3333;
+	color: white;
+}
+
+caption {
+	background-color: #eef;
+	padding: 0.3rem;
+	margin: 0.6rem 3rem 0.6rem;
+	border-radius: 0.3rem;
+
+	transition:
+		background-color 0.3s ease,
+		box-shadow 0.3s ease;
+}
+
+caption:hover {
+	background-color: #def;
+	box-shadow: 0 0 8px #3cf;
+}
+
+thead {
+	border-bottom: #333 2px solid;
+	box-shadow: 0 5px 3px #3333;
+	overflow: hidden;
+	border-radius: 1rem 1rem 0 0;
+}
+
+thead :is(th, td):first-child {
+	border-top-left-radius: 1rem;
+}
+
+thead :is(th, td):last-child {
+	border-top-right-radius: 1rem;
+}
+
+tbody {
+	overflow-y: auto;
+	min-height: 200px;
+	max-height: 500px;
+}
+
+:is(tbody, table) > tr {
+	transition:
+		background-color 0.3s ease,
+		color 0.3s ease,
+		transform 0.3s ease;
+}
+
+:is(tbody, table) > tr:hover {
+	background-color: #3335;
+	color: white;
+	transform: scale(1.08);
+}
+
+:is(tbody, table) > tr :is(td, th) {
+	border-radius: 0.6rem;
+}
+
+:is(tbody, table) > tr:hover :is(th, td):not(:hover) {
+	opacity: 0.2;
+}
+
+:is(tbody, table) > :is(th, td):hover {
+	transform: scale(1.05);
+	background-color: #def;
+	color: white;
+	border-color: #3cf;
+}
+
+tfoot {
+	border-top: #333 2px solid;
+	box-shadow: 0 -5px 3px #3333;
+}
+
+tfoot :is(th, td):first-child {
+	border-bottom-left-radius: 1rem;
+}
+
+tfoot :is(th, td):last-child {
+	border-bottom-right-radius: 1rem;
+}

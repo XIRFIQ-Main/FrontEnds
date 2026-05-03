@@ -1,0 +1,21 @@
+nav {
+	display: flex;
+	align-items: center;
+	flex-direction: row;
+	justify-content: space-between;
+	overflow: auto;
+
+	a:link {
+		color: white;
+	}
+
+	ul {
+		display: flex;
+		justify-content: center;
+		list-style: none;
+		overflow: visible;
+		gap: 3rem;
+		flex: 1 1 auto;
+		mask-image: linear-gradient(to right, transparent, white, transparent);
+	}
+}

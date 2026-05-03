@@ -1,0 +1,72 @@
+.effect-crash-both {
+	position: relative;
+	z-index: 1;
+	overflow: hidden;
+
+	&::before,
+	&::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		width: 100%;
+		visibility: hidden;
+		height: 100%;
+		background: linear-gradient(45deg, #46f, #3e7) repeat-x;
+	}
+
+	&::before {
+		left: -150%;
+		z-index: -1;
+		border-radius: 0 20% 20% 0;
+		animation: shine 1s linear infinite;
+		transition:
+			left 0.5s ease,
+			visibility 0.1s;
+	}
+	&::after {
+		z-index: -2;
+		right: -150%;
+		border-radius: 20% 0 0 20%;
+		transition:
+			right 0.35s ease,
+			visibility 0.1s;
+	}
+
+	&:hover {
+		color: white;
+
+		&::before,
+		&::after {
+			box-shadow: 0 0 12px 5px #3465;
+			visibility: visible;
+		}
+		&::before {
+			left: 0;
+		}
+		&::after {
+			right: 0;
+		}
+	}
+}
+
+:where(main, footer, aside) {
+	&:not(:has(*[open], :hover, *:focus, *:focus-within, .focus)) * {
+		filter: blur(2px);
+		scale: 0.9;
+	}
+}
+
+:has([script~="parent.hide"]):checked {
+	scale: 0;
+}
+
+
+@keyframes shine {
+	0% {
+		background-position-x: 0%;
+	}
+
+	100% {
+		background-position-x: 200%;
+	}
+}

@@ -1,0 +1,29 @@
+textarea {
+	width: 100%;
+	min-height: 50px;
+	margin: 1rem auto;
+	padding: 0.5rem;
+	border: 2px solid #3333;
+	border-radius: 0.6rem;
+	max-height: 350px;
+	resize: vertical;
+	transition:
+		border-color 0.3s ease,
+		scale 0.1s ease,
+		box-shadow 0.3s ease;
+
+	&::placeholder {
+		color: white;
+		background-color: #3333;
+		padding: 0.3rem 0.5rem;
+		border-radius: 0.3rem;
+	}
+
+	&:focus {
+		outline: none;
+		scale: 1.03;
+		border-color: var(--primary-color);
+		box-shadow: 0 0 8px
+			color-mix(in srgb, var(--primary-color), transparent 50%);
+	}
+}

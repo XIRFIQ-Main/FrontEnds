@@ -1,0 +1,53 @@
+:root {
+	--primary-color: #325ffc;
+	--head-size: 5rem;
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+    place-content: inherit;
+    place-items: inherit;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding: var(--head-size);
+	text-align: center;
+	text-align-last: center;
+	font:
+		0.9rem/1.8 Arial,
+		Helvetica,
+		sans-serif;
+	user-select: none;
+	word-spacing: 4px;
+	letter-spacing: 1.05px;
+}
+
+body {min-height: 100vh}
+
+[lang="ar"], :lang(ar) {letter-spacing: normal;}
+
+:where(.container, header, aside, main, section, article, address, footer, figure, search, form, fieldset):not(
+		.unDivTouch,
+		.dropdown
+	) {
+	display: flex;
+	padding: 0.4rem;
+}
+
+:where(.container, aside, main, section, article, address, figure, search, form, fieldset):not(
+		.unDivTouch,
+		.dropdown
+	)
+{
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+header {
+	position: sticky;
+	top: var(--head-position, 0);
+}

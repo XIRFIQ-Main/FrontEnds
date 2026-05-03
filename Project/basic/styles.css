@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    transition: 350ms;
+}
+
+html {
+    font: 300 1rem/180% fantasy;
+    background-color: #235;
+    color: #eef;
+    user-select: none;
+    text-align: center;
+}
+
+a {
+    color: #bdf;
+    text-transform: capitalize;
+    font: 800 0.9rem Arial;
+}
+
+@property --radius-linear-gradient-1 {
+}
+
+header {
+    --radius-linear-gradient-1: 45deg;
+    position: sticky;
+    top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding: 0.4rem 3rem;
+    border: solid transparent 0.1rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    margin-inline: auto;
+    width: 85%;
+    background-color: #47fc;
+    background-image: linear-gradient(var(--radius-linear-gradient-1), transparent, #fff5);
+    transition: 0.4s;
+
+    #brand {
+        padding: 0.3rem 0.6rem;
+        border-radius: 0.6rem;
+        border: 0.4px solid #fff5;
+        box-shadow:
+            0 0 5px #fff4,
+            0 0 5px #fff4 inset,
+            0 3px 3px 5px #fff4;
+    }
+
+    nav {
+        margin-inline: auto;
+        /*
+        overflow: visible;
+        overflow-x: auto;
+        */
+
+        ul {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+            padding: 0.3rem;
+
+            li {
+                padding: 0.4rem 0.8rem;
+                min-width: 80px;
+                border: 2px solid transparent;
+                border-radius: 0.3rem;
+
+                a {
+                    font: 700 0.9rem monospace;
+                    display: block;
+                }
+
+                &:hover {
+                    scale: 1.05;
+                    translate: 0 -2px;
+                    background-color: #15f4;
+                    border: 2px solid #acfa;
+                    text-shadow: 0 4px 25px #efc;
+                    box-shadow:
+                        0 -3px 20px 4px #7ef5,
+                        0 -3px 60px 4px #fff5,
+                        0 -1px 5px 1px #7ef3 inset,
+                        0 -1px 20px 1px #fff5 inset;
+                }
+
+                &:active {
+                    scale: 1.03;
+                    translate: 0 5px;
+                    text-shadow: 0 0 15px #fff;
+                    border-width: 3px;
+                    box-shadow:
+                        0 3px 15px 5px #7ef5,
+                        0 3px 45px 5px #fff5;
+
+                    a {
+                        scale: 1.1;
+                    }
+                }
+            }
+        }
+    }
+
+    &:hover {
+        --radius-linear-gradient-1: 315deg;
+        background-color: #47f;
+        border: solid 4px #39f5;
+        padding: 0.7rem 10rem;
+        width: 95%;
+        box-shadow:
+            0 0 30px 2px #efc5,
+            0 0 15px 4px #acf,
+            0 0 20px 2px #efc5 inset;
+        gap: 1.5rem;
+
+        #brand {
+            text-indent: 10px;
+            box-shadow:
+                0 0 15px 3px #fff3,
+                0 0 15px 3px #fff3 inset,
+                -15px 0 15px 3px #fff2;
+            padding-inline: 1rem;
+
+            a {
+                font-size: 1.1rem;
+            }
+
+            &:hover {
+                scale: 1.2;
+                text-indent: 0;
+                box-shadow:
+                    0 0 20px 3px #fffa,
+                    0 0 20px 3px #fffa inset;
+                rotate: 360deg;
+
+                a {
+                    scale: 1.1;
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 660px) {
+}
+
+@media (max-width: 660px) {
+    header {
+        gap: 0;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        #brand {
+            box-shadow: 0 0 15px 3px #fff5;
+        }
+
+        nav {
+            width: 60%;
+            padding-inline: 1rem;
+            border-radius: 0.6rem;
+
+            ::-webkit-scrollbar {
+                display: none;
+            }
+
+            &:hover {
+                scale: 1.06;
+                box-shadow:
+                    0 0 12px 3px #efc6,
+                    0 0 12px 3px #efc6 inset;
+                background-color: #58f;
+                padding: 0.6rem;
+                width: 90%;
+            }
+        }
+    }
+}
+
+main {
+    background-color: #ccca;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 0 12px 3px #fff6;
+    font: 0.9rem Arial;
+}

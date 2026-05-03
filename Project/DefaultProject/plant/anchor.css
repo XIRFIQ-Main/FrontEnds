@@ -1,0 +1,13 @@
+a:link,
+[role="link"] {
+	text-decoration-color: transparent;
+	color: var(--primary-color);
+	padding-inline: 0.4rem;
+
+	&:hover {
+		color: color-mix(in srgb, var(--primary-color), white 10%);
+		text-decoration-color: currentColor;
+		text-shadow: 0 0 4px color-mix(in srgb, currentColor, transparent 50%);
+		text-decoration: underline;
+	}
+}
